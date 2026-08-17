@@ -1,0 +1,32 @@
+Algorithme: analyser_phrase
+variables:
+    phrase:chaine
+    i, longueur, mots, voyelles:entier
+
+Debut
+ lire(phrase)
+
+    i := 1
+    longueur := 0
+    mots := 1
+    voyelles := 0
+Tant que phrase[i] <> "." Faire
+
+        longueur := longueur + 1
+Si (phrase[i] = " ") Alors
+            mots := mots + 1
+ Finsi
+        i := i + 1
+
+ FinTantQue
+
+ longueur := longueur + 1
+
+ Ecrire("Longueur : ", longueur)
+ Ecrire("Nombre de mots : ", mots)
+ Ecrire("Nombre de voyelles : ", voyelles)
+
+Fin
+
+
+
